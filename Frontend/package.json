@@ -1,0 +1,44 @@
+{
+  "name": "studyai-app",
+  "version": "1.0.0",
+  "description": "AI-powered study assistant with local Mistral integration",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "reset": "expo start --clear"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.0.0",
+    "expo": "~50.0.0",
+    "expo-blur": "^14.1.5",
+    "expo-constants": "~15.4.0",
+    "expo-crypto": "~12.8.1",
+    "expo-font": "~11.10.3",
+    "expo-linear-gradient": "^14.1.5",
+    "expo-linking": "~6.2.2",
+    "expo-router": "~3.4.0",
+    "expo-splash-screen": "~0.26.5",
+    "expo-status-bar": "~1.11.1",
+    "expo-system-ui": "~2.9.0",
+    "lodash": "^4.17.21",
+    "lodash.debounce": "^4.0.8",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-safe-area-context": "4.8.2",
+    "react-native-screens": "~3.29.0",
+    "react-native-url-polyfill": "^2.0.0",
+    "react-native-web": "~0.19.6",
+    "readable-stream": "^4.7.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@types/lodash": "^4.17.17",
+    "@types/react": "~18.2.45",
+    "typescript": "^5.1.3"
+  },
+  "private": true
+}
