@@ -33,3 +33,7 @@ pids
 *.pid
 *.seed
 *.pid.lock
+# Secrets
+.env
+*.env
+!.env.example

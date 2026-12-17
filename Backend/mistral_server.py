@@ -3,6 +3,12 @@ from flask_cors import CORS
 import os
 from groq import Groq
 
+try:
+    from dotenv import load_dotenv
+    load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
+except ImportError:
+    pass  # python-dotenv is optional; plain environment variables still work
+
 app = Flask(__name__)
 CORS(app)
 
@@ -12,8 +18,12 @@ client = None
 def initialize_groq():
     global client
     try:
-        # Replace 'your_api_key_here' with your actual Groq API key
-        api_key = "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"  # PASTE YOUR API KEY HERE
+        # The key is read from the GROQ_API_KEY environment variable (or Backend/.env).
+        # Never write the key in this file: the repository is public.
+        api_key = os.environ.get("GROQ_API_KEY")
+        if not api_key:
+            print("GROQ_API_KEY is not set. Copy Backend/.env.example to Backend/.env and add your key.")
+            return False
         client = Groq(api_key=api_key)
         return True
     except Exception as e:
